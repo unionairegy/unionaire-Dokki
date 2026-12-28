@@ -22,7 +22,10 @@ f.parentNode.insertBefore(j,f);})(window,document,'script','dataLayer','GTM-PML9
   "@context": "https://schema.org",
   "@graph": [
     {
-      "@type": "LocalBusiness",
+      "@type": [
+        "LocalBusiness",
+        "HomeAndConstructionBusiness"
+      ],
       "@id": "https://unionaire.maintenance-eg.net/#localbusiness",
       "name": "Union Air",
       "alternateName": [
@@ -267,9 +270,6 @@ f.parentNode.insertBefore(j,f);})(window,document,'script','dataLayer','GTM-PML9
         "الكوثر، الشيخ زايد",
         "الزهور، الشيخ زايد"
       ],
-      "hasOfferCatalog": {
-        "@id": "https://unionaire.maintenance-eg.net/#catalog"
-      },
       "mainEntityOfPage": {
         "@id": "https://unionaire.maintenance-eg.net/#webpage"
       }
@@ -311,201 +311,176 @@ f.parentNode.insertBefore(j,f);})(window,document,'script','dataLayer','GTM-PML9
       }
     },
     {
-      "@type": "OfferCatalog",
-      "@id": "https://unionaire.maintenance-eg.net/#catalog",
-      "name": "خدمات صيانة أجهزة يونيون اير",
-      "itemListElement": [
+      "@type": "Service",
+      "@id": "https://unionaire.maintenance-eg.net/#washing",
+      "name": "صيانة غسالات يونيون اير",
+      "serviceType": "إصلاح الغسالات",
+      "url": "https://unionaire.maintenance-eg.net/#washing",
+      "provider": {
+        "@id": "https://unionaire.maintenance-eg.net/#localbusiness"
+      },
+      "description": "فحص متكامل لدوائر الغسيل والطرد والعصر والتسخين في غسالات يونيون اير، مع مراجعة حالة الحلة، والمساعدين، والرولمان بلي، ولوحة التحكم، ومعالجة الرطوبة والبارومة في الهيكل السفلي لتفادي الأعطال المتكررة وحماية المكونات الداخلية وضبط اتزان الدوران.",
+      "areaServed": [
         {
-          "@type": "Offer",
-          "itemOffered": {
-            "@type": "Service",
-            "@id": "https://unionaire.maintenance-eg.net/#washing",
-            "name": "صيانة غسالات يونيون اير",
-            "serviceType": "إصلاح الغسالات",
-            "url": "https://unionaire.maintenance-eg.net/#washing",
-            "provider": {
-              "@id": "https://unionaire.maintenance-eg.net/#localbusiness"
-            },
-            "description": "فحص متكامل لدوائر الغسيل والطرد والعصر والتسخين في غسالات يونيون اير، مع مراجعة حالة الحلة، والمساعدين، والرولمان بلي، ولوحة التحكم، ومعالجة الرطوبة والبارومة في الهيكل السفلي لتفادي الأعطال المتكررة وحماية المكونات الداخلية وضبط اتزان الدوران.",
-            "areaServed": [
-              {
-                "@type": "City",
-                "name": "القاهرة"
-              },
-              {
-                "@type": "City",
-                "name": "الجيزة"
-              },
-              {
-                "@type": "City",
-                "name": "مدينة 6 أكتوبر"
-              },
-              {
-                "@type": "City",
-                "name": "الشيخ زايد"
-              }
-            ]
-          }
+          "@type": "City",
+          "name": "القاهرة"
         },
         {
-          "@type": "Offer",
-          "itemOffered": {
-            "@type": "Service",
-            "@id": "https://unionaire.maintenance-eg.net/#refrigerators",
-            "name": "صيانة ثلاجات يونيون اير",
-            "serviceType": "إصلاح الثلاجات",
-            "url": "https://unionaire.maintenance-eg.net/#refrigerators",
-            "provider": {
-              "@id": "https://unionaire.maintenance-eg.net/#localbusiness"
-            },
-            "description": "متابعة منظومة التبريد في ثلاجات يونيون اير النوفروست والتقليدية عبر فحص المراوح، والسخانات، والحساسات، والترموستات، وكاوتش الباب، لضمان توزيع هواء متوازن دون تراكم ثلج أو إجهاد زائد على الكمبروسر مع اختبار استقرار الحرارة.",
-            "areaServed": [
-              {
-                "@type": "City",
-                "name": "القاهرة"
-              },
-              {
-                "@type": "City",
-                "name": "الجيزة"
-              },
-              {
-                "@type": "City",
-                "name": "مدينة 6 أكتوبر"
-              },
-              {
-                "@type": "City",
-                "name": "الشيخ زايد"
-              }
-            ]
-          }
+          "@type": "City",
+          "name": "الجيزة"
         },
         {
-          "@type": "Offer",
-          "itemOffered": {
-            "@type": "Service",
-            "@id": "https://unionaire.maintenance-eg.net/#freezers",
-            "name": "صيانة ديب فريزر يونيون اير",
-            "serviceType": "إصلاح أجهزة التجميد",
-            "url": "https://unionaire.maintenance-eg.net/#freezers",
-            "provider": {
-              "@id": "https://unionaire.maintenance-eg.net/#localbusiness"
-            },
-            "description": "فحص ديب فريزر يونيون اير الرأسي والأفقي من حيث استقرار درجات التجميد، وكفاءة الإذابة، وحساسات الحرارة، وعزل الباب، ومسارات التصريف لمنع تلف الأطعمة أو ارتفاع استهلاك الكهرباء والحفاظ على سلامة الأدراج.",
-            "areaServed": [
-              {
-                "@type": "City",
-                "name": "القاهرة"
-              },
-              {
-                "@type": "City",
-                "name": "الجيزة"
-              },
-              {
-                "@type": "City",
-                "name": "مدينة 6 أكتوبر"
-              },
-              {
-                "@type": "City",
-                "name": "الشيخ زايد"
-              }
-            ]
-          }
+          "@type": "City",
+          "name": "مدينة 6 أكتوبر"
         },
         {
-          "@type": "Offer",
-          "itemOffered": {
-            "@type": "Service",
-            "@id": "https://unionaire.maintenance-eg.net/#air-conditioners",
-            "name": "صيانة تكييفات يونيون اير",
-            "serviceType": "صيانة التكييفات",
-            "url": "https://unionaire.maintenance-eg.net/#air-conditioners",
-            "provider": {
-              "@id": "https://unionaire.maintenance-eg.net/#localbusiness"
-            },
-            "description": "فحص وتشغيل تكييفات يونيون اير مع تنظيف الفلاتر والمبادلات الحرارية، ومراجعة ضغط الدائرة، وحساسات الحرارة، وكارتة التحكم، ومعالجة تنقيط المياه من الوحدة الداخلية أو ضعف تدفق الهواء مع فحص التوصيلات.",
-            "areaServed": [
-              {
-                "@type": "City",
-                "name": "القاهرة"
-              },
-              {
-                "@type": "City",
-                "name": "الجيزة"
-              },
-              {
-                "@type": "City",
-                "name": "مدينة 6 أكتوبر"
-              },
-              {
-                "@type": "City",
-                "name": "الشيخ زايد"
-              }
-            ]
-          }
+          "@type": "City",
+          "name": "الشيخ زايد"
+        }
+      ]
+    },
+    {
+      "@type": "Service",
+      "@id": "https://unionaire.maintenance-eg.net/#refrigerators",
+      "name": "صيانة ثلاجات يونيون اير",
+      "serviceType": "إصلاح الثلاجات",
+      "url": "https://unionaire.maintenance-eg.net/#refrigerators",
+      "provider": {
+        "@id": "https://unionaire.maintenance-eg.net/#localbusiness"
+      },
+      "description": "متابعة منظومة التبريد في ثلاجات يونيون اير النوفروست والتقليدية عبر فحص المراوح، والسخانات، والحساسات، والترموستات، وكاوتش الباب، لضمان توزيع هواء متوازن دون تراكم ثلج أو إجهاد زائد على الكمبروسر مع اختبار استقرار الحرارة.",
+      "areaServed": [
+        {
+          "@type": "City",
+          "name": "القاهرة"
         },
         {
-          "@type": "Offer",
-          "itemOffered": {
-            "@type": "Service",
-            "@id": "https://unionaire.maintenance-eg.net/#cookers",
-            "name": "صيانة بوتاجازات يونيون اير",
-            "serviceType": "إصلاح البوتاجازات",
-            "url": "https://unionaire.maintenance-eg.net/#cookers",
-            "provider": {
-              "@id": "https://unionaire.maintenance-eg.net/#localbusiness"
-            },
-            "description": "فحص شعلات بوتاجازات يونيون اير، والإشعال الذاتي، والمنظمات، وحوامل الأواني، ومفصلات الأفران، وتوزيع الحرارة لضمان اشتعال منتظم وأمان كامل في الاستخدام اليومي مع مراجعة مسارات الغاز والتهوية.",
-            "areaServed": [
-              {
-                "@type": "City",
-                "name": "القاهرة"
-              },
-              {
-                "@type": "City",
-                "name": "الجيزة"
-              },
-              {
-                "@type": "City",
-                "name": "مدينة 6 أكتوبر"
-              },
-              {
-                "@type": "City",
-                "name": "الشيخ زايد"
-              }
-            ]
-          }
+          "@type": "City",
+          "name": "الجيزة"
         },
         {
-          "@type": "Offer",
-          "itemOffered": {
-            "@type": "Service",
-            "@id": "https://unionaire.maintenance-eg.net/#heaters",
-            "name": "صيانة سخانات يونيون اير",
-            "serviceType": "إصلاح السخانات",
-            "url": "https://unionaire.maintenance-eg.net/#heaters",
-            "provider": {
-              "@id": "https://unionaire.maintenance-eg.net/#localbusiness"
-            },
-            "description": "اختبار سخانات يونيون اير الكهربائية والغاز من حيث الثرموستات، وعناصر التسخين، وصمامات الأمان، وتنظيف الترسبات الكلسية للحفاظ على سرعة التسخين وسلامة التوصيلات وثبات ضغط المياه الساخنة.",
-            "areaServed": [
-              {
-                "@type": "City",
-                "name": "القاهرة"
-              },
-              {
-                "@type": "City",
-                "name": "الجيزة"
-              },
-              {
-                "@type": "City",
-                "name": "مدينة 6 أكتوبر"
-              },
-              {
-                "@type": "City",
-                "name": "الشيخ زايد"
-              }
-            ]
-          }
+          "@type": "City",
+          "name": "مدينة 6 أكتوبر"
+        },
+        {
+          "@type": "City",
+          "name": "الشيخ زايد"
+        }
+      ]
+    },
+    {
+      "@type": "Service",
+      "@id": "https://unionaire.maintenance-eg.net/#freezers",
+      "name": "صيانة ديب فريزر يونيون اير",
+      "serviceType": "إصلاح أجهزة التجميد",
+      "url": "https://unionaire.maintenance-eg.net/#freezers",
+      "provider": {
+        "@id": "https://unionaire.maintenance-eg.net/#localbusiness"
+      },
+      "description": "فحص ديب فريزر يونيون اير الرأسي والأفقي من حيث استقرار درجات التجميد، وكفاءة الإذابة، وحساسات الحرارة، وعزل الباب، ومسارات التصريف لمنع تلف الأطعمة أو ارتفاع استهلاك الكهرباء والحفاظ على سلامة الأدراج.",
+      "areaServed": [
+        {
+          "@type": "City",
+          "name": "القاهرة"
+        },
+        {
+          "@type": "City",
+          "name": "الجيزة"
+        },
+        {
+          "@type": "City",
+          "name": "مدينة 6 أكتوبر"
+        },
+        {
+          "@type": "City",
+          "name": "الشيخ زايد"
+        }
+      ]
+    },
+    {
+      "@type": "Service",
+      "@id": "https://unionaire.maintenance-eg.net/#air-conditioners",
+      "name": "صيانة تكييفات يونيون اير",
+      "serviceType": "صيانة التكييفات",
+      "url": "https://unionaire.maintenance-eg.net/#air-conditioners",
+      "provider": {
+        "@id": "https://unionaire.maintenance-eg.net/#localbusiness"
+      },
+      "description": "فحص وتشغيل تكييفات يونيون اير مع تنظيف الفلاتر والمبادلات الحرارية، ومراجعة ضغط الدائرة، وحساسات الحرارة، وكارتة التحكم، ومعالجة تنقيط المياه من الوحدة الداخلية أو ضعف تدفق الهواء مع فحص التوصيلات.",
+      "areaServed": [
+        {
+          "@type": "City",
+          "name": "القاهرة"
+        },
+        {
+          "@type": "City",
+          "name": "الجيزة"
+        },
+        {
+          "@type": "City",
+          "name": "مدينة 6 أكتوبر"
+        },
+        {
+          "@type": "City",
+          "name": "الشيخ زايد"
+        }
+      ]
+    },
+    {
+      "@type": "Service",
+      "@id": "https://unionaire.maintenance-eg.net/#cookers",
+      "name": "صيانة بوتاجازات يونيون اير",
+      "serviceType": "إصلاح البوتاجازات",
+      "url": "https://unionaire.maintenance-eg.net/#cookers",
+      "provider": {
+        "@id": "https://unionaire.maintenance-eg.net/#localbusiness"
+      },
+      "description": "فحص شعلات بوتاجازات يونيون اير، والإشعال الذاتي، والمنظمات، وحوامل الأواني، ومفصلات الأفران، وتوزيع الحرارة لضمان اشتعال منتظم وأمان كامل في الاستخدام اليومي مع مراجعة مسارات الغاز والتهوية.",
+      "areaServed": [
+        {
+          "@type": "City",
+          "name": "القاهرة"
+        },
+        {
+          "@type": "City",
+          "name": "الجيزة"
+        },
+        {
+          "@type": "City",
+          "name": "مدينة 6 أكتوبر"
+        },
+        {
+          "@type": "City",
+          "name": "الشيخ زايد"
+        }
+      ]
+    },
+    {
+      "@type": "Service",
+      "@id": "https://unionaire.maintenance-eg.net/#heaters",
+      "name": "صيانة سخانات يونيون اير",
+      "serviceType": "إصلاح السخانات",
+      "url": "https://unionaire.maintenance-eg.net/#heaters",
+      "provider": {
+        "@id": "https://unionaire.maintenance-eg.net/#localbusiness"
+      },
+      "description": "اختبار سخانات يونيون اير الكهربائية والغاز من حيث الثرموستات، وعناصر التسخين، وصمامات الأمان، وتنظيف الترسبات الكلسية للحفاظ على سرعة التسخين وسلامة التوصيلات وثبات ضغط المياه الساخنة.",
+      "areaServed": [
+        {
+          "@type": "City",
+          "name": "القاهرة"
+        },
+        {
+          "@type": "City",
+          "name": "الجيزة"
+        },
+        {
+          "@type": "City",
+          "name": "مدينة 6 أكتوبر"
+        },
+        {
+          "@type": "City",
+          "name": "الشيخ زايد"
         }
       ]
     },
