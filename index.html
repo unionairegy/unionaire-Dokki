@@ -111,6 +111,62 @@
             "@type": "Answer",
             "text": "نعم، يتم تحديد العطل وقطع الغيار المطلوبة إن وجدت وتوضيح التكلفة قبل بدء الإصلاح."
           }
+        },
+        {
+          "@type": "Question",
+          "name": "لماذا تتوقف غسالة يونيون اير عن سحب أو طرد المياه؟",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "قد يرجع ذلك إلى انخفاض ضغط الشبكة، أو انسداد فلتر الطلمبة، أو انثناء خرطوم الصرف، أو خلل في حساس منسوب المياه أو صمام الدخول."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "ما سبب ضعف التبريد في الجزء السفلي لثلاجة يونيون اير؟",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "غالباً يرتبط بانسداد ممرات الهواء أو تراكم الثلج على المبخر أو مشكلة في مروحة التوزيع أو حساس الإذابة، وليس بالضرورة نقص وسيط التبريد."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "كيف يتم التعامل مع بارومة وصدأ قاعدة الغسالة؟",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "يتم فحص مصدر الرطوبة أو التسريب أولاً ثم تقييم إمكانية المعالجة والسمكرة والدهان المناسب حسب حالة الصاج."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "هل تستقبلون البلاغات على مدار 24 ساعة؟",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "نعم، يتم استقبال البلاغات يومياً على مدار 24 ساعة وتنسيق الموعد حسب المنطقة وتوافر الفني."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "ما البيانات المطلوبة قبل حجز الفحص؟",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "الاسم ورقم الهاتف ونوع الجهاز ورقم الموديل إن أمكن، ووصف العطل والمنطقة والموعد المناسب."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "لماذا ينقط تكييف يونيون اير مياهاً من الوحدة الداخلية؟",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "قد يحدث بسبب انسداد خرطوم الصرف أو اتساخ الفلاتر والمبخر أو عدم استواء تركيب الوحدة الداخلية."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "ما أسباب ضعف اشتعال بوتاجاز يونيون اير أو تأخر تسخين السخان؟",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "في البوتاجاز يرتبط بتراكم الدهون على الفونيات أو شمعات الإشعال، وفي السخان بالترسبات الكلسية أو الثرموستات أو عنصر التسخين."
+          }
         }
       ]
     }
@@ -214,7 +270,7 @@ tbody tr:hover{background:#eef6f1}
 .mapinfo,.mapframe{background:#fff;border:1px solid var(--line);border-radius:14px;overflow:hidden}
 .mapinfo{padding:22px}.mapinfo h3{color:var(--slate);margin:0 0 10px}.mapinfo p{font-size:14px;color:var(--muted);margin:7px 0}.mapinfo strong{color:var(--slate)}.mapinfo a:not(.btn){color:var(--green-dark);font-weight:800}
 .mapinfo .direction-link{display:inline-block;color:var(--green-dark);font-weight:800;margin-top:12px;text-decoration:underline;text-underline-offset:3px}
-.mapframe,.mapframe iframe{min-height:360px;width:100%;height:100%;border:0;display:block}
+.mapframe,.mapframe iframe{min-height:420px;width:100%;height:100%;border:0;display:block}
 .booking{background:linear-gradient(145deg,var(--slate),var(--green-dark));padding:30px;border-radius:19px;color:#fff}
 .booking .heading h2{color:#fff}.booking .heading p{color:#dceee4}
 .formgrid{display:grid;grid-template-columns:repeat(2,1fr);gap:14px}
@@ -236,6 +292,10 @@ tbody tr:hover{background:#eef6f1}
 .review-avatar{display:grid;place-items:center;width:38px;height:38px;border-radius:50%;background:var(--green-soft);color:var(--green-dark);font-weight:800;flex:0 0 38px}
 .review-card-stars{color:var(--accent);font-size:.95rem;letter-spacing:1px}
 .review-text{margin:0;color:#334155;font-size:.88rem;line-height:1.8}
+.faqs{display:grid;gap:10px}
+details{background:#fff;border:1px solid var(--line);border-radius:11px;padding:14px 17px}
+summary{font-weight:800;color:var(--slate);cursor:pointer}
+details p{color:#4b5e71;margin:8px 0 0}
 footer{background:var(--slate);color:#dce5ec;padding:42px 0 42px;text-align:right}
 .footer-grid{display:grid;grid-template-columns:1.2fr .9fr .9fr;gap:28px;margin-bottom:26px}
 .footer-col h3{color:#fff;font-size:17px;margin:0 0 12px;border-bottom:1px solid rgba(255,255,255,.14);padding-bottom:8px}
@@ -245,8 +305,8 @@ footer{background:var(--slate);color:#dce5ec;padding:42px 0 42px;text-align:righ
 .footer-col a:hover{text-decoration:underline}
 .footer-bottom{border-top:1px solid rgba(255,255,255,.14);padding-top:16px;text-align:center;font-size:13px;color:#9bb0c1}
 .mobilebar{display:none}
-@media(max-width:1080px){.reviews-grid{grid-template-columns:repeat(2,1fr)}}
-@media(max-width:940px){.cards,.hero-subs{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:1080px){.reviews-grid{grid-template-columns:repeat(3,1fr)}}
+@media(max-width:940px){.cards,.hero-subs{grid-template-columns:repeat(2,1fr)}.reviews-grid{grid-template-columns:repeat(2,1fr)}}
 @media(max-width:720px){
  .wrap{width:calc(100% - 26px)}.actions{display:none}
  .highlights{grid-template-columns:repeat(2,1fr)}.section{padding:36px 0}
@@ -275,10 +335,11 @@ footer{background:var(--slate);color:#dce5ec;padding:42px 0 42px;text-align:righ
       <a href="#services">الخدمات الفنية</a>
       <a href="#codes">جدول الأعطال</a>
       <a href="#guide">أعطال يونيون اير</a>
+      <a href="#booking">حجز فحص</a>
       <a href="#location">الخريطة</a>
       <a href="#areas">مناطق الخدمة</a>
-      <a href="#reviews">التقييمات</a>
-      <a href="#booking">حجز فحص</a>
+      <a href="#reviews">آراء عملائنا</a>
+      <a href="#faq">الأسئلة الشائعة</a>
     </nav>
     <div class="actions">
       <a class="btn call" href="tel:+201015789477">اتصل الآن</a>
@@ -334,12 +395,12 @@ footer{background:var(--slate);color:#dce5ec;padding:42px 0 42px;text-align:righ
   <section id="services" class="section">
     <div class="wrap">
       <div class="heading">
-        <h2>الخدمات الفنية ليونيون اير</h2>
+        <h2>الخدمات الفنية لمركز يونيون اير</h2>
         <p>تفصيل الأعطال الأكثر تكراراً لكل جهاز وفق منهجية فحص واضحة</p>
       </div>
       <div class="cards">
         <article class="card">
-          <h3>غسالات يونيون اير</h3>
+          <h3>صيانة غسالات يونيون اير</h3>
           <p>فحص متكامل لدوائر الغسيل والطرد والعصر والتسخين في غسالات يونيون اير، مع مراجعة حالة الحلة، والمساعدين، والرولمان بلي، ولوحة التحكم، ومعالجة الرطوبة والبارومة في الهيكل السفلي لتفادي الأعطال المتكررة وحماية المكونات الداخلية وضبط اتزان الدوران.</p>
           <div class="faultbox">
             <strong>أعطال غسالات يونيون اير الشائعة</strong>
@@ -355,7 +416,7 @@ footer{background:var(--slate);color:#dce5ec;padding:42px 0 42px;text-align:righ
           <a class="btn" href="#booking">طلب فحص غسالات يونيون اير</a>
         </article>
         <article class="card">
-          <h3>ثلاجات يونيون اير</h3>
+          <h3>صيانة ثلاجات يونيون اير</h3>
           <p>متابعة منظومة التبريد في ثلاجات يونيون اير النوفروست والتقليدية عبر فحص المراوح، والسخانات، والحساسات، والترموستات، وكاوتش الباب، لضمان توزيع هواء متوازن دون تراكم ثلج أو إجهاد زائد على الكمبروسر مع اختبار استقرار الحرارة.</p>
           <div class="faultbox">
             <strong>أعطال ثلاجات يونيون اير الشائعة</strong>
@@ -371,7 +432,7 @@ footer{background:var(--slate);color:#dce5ec;padding:42px 0 42px;text-align:righ
           <a class="btn" href="#booking">طلب فحص ثلاجات يونيون اير</a>
         </article>
         <article class="card">
-          <h3>ديب فريزر يونيون اير</h3>
+          <h3>صيانة ديب فريزر يونيون اير</h3>
           <p>فحص ديب فريزر يونيون اير الرأسي والأفقي من حيث استقرار درجات التجميد، وكفاءة الإذابة، وحساسات الحرارة، وعزل الباب، ومسارات التصريف لمنع تلف الأطعمة أو ارتفاع استهلاك الكهرباء والحفاظ على سلامة الأدراج.</p>
           <div class="faultbox">
             <strong>أعطال ديب فريزر يونيون اير الشائعة</strong>
@@ -387,7 +448,7 @@ footer{background:var(--slate);color:#dce5ec;padding:42px 0 42px;text-align:righ
           <a class="btn" href="#booking">طلب فحص ديب فريزر يونيون اير</a>
         </article>
         <article class="card">
-          <h3>تكييفات يونيون اير</h3>
+          <h3>صيانة تكييفات يونيون اير</h3>
           <p>فحص وتشغيل تكييفات يونيون اير مع تنظيف الفلاتر والمبادلات الحرارية، ومراجعة ضغط الدائرة، وحساسات الحرارة، وكارتة التحكم، ومعالجة تنقيط المياه من الوحدة الداخلية أو ضعف تدفق الهواء مع فحص التوصيلات.</p>
           <div class="faultbox">
             <strong>أعطال تكييفات يونيون اير الشائعة</strong>
@@ -403,7 +464,7 @@ footer{background:var(--slate);color:#dce5ec;padding:42px 0 42px;text-align:righ
           <a class="btn" href="#booking">طلب فحص تكييفات يونيون اير</a>
         </article>
         <article class="card">
-          <h3>بوتاجازات يونيون اير</h3>
+          <h3>صيانة بوتاجازات يونيون اير</h3>
           <p>فحص شعلات بوتاجازات يونيون اير، والإشعال الذاتي، والمنظمات، وحوامل الأواني، ومفصلات الأفران، وتوزيع الحرارة لضمان اشتعال منتظم وأمان كامل في الاستخدام اليومي مع مراجعة مسارات الغاز والتهوية.</p>
           <div class="faultbox">
             <strong>أعطال بوتاجازات يونيون اير الشائعة</strong>
@@ -411,7 +472,7 @@ footer{background:var(--slate);color:#dce5ec;padding:42px 0 42px;text-align:righ
               <li>ضعف شعلات بوتاجاز يونيون اير أو انطفائها</li>
               <li>تعطل الإشعال الذاتي في بعض العيون</li>
               <li>عدم انتظام حرارة الفرن أو ضعف الاشتعال</li>
-              <li>تأكل حوامل الأواني أو مفصلات الباب</li>
+              <li>تآكل حوامل الأواني أو مفصلات الباب</li>
               <li>تسريب أو ضعف تدفق الغاز في الفونيات</li>
               <li>صعوبة التحكم في مفاتيح التشغيل</li>
             </ul>
@@ -419,7 +480,7 @@ footer{background:var(--slate);color:#dce5ec;padding:42px 0 42px;text-align:righ
           <a class="btn" href="#booking">طلب فحص بوتاجازات يونيون اير</a>
         </article>
         <article class="card">
-          <h3>سخانات يونيون اير</h3>
+          <h3>صيانة سخانات يونيون اير</h3>
           <p>اختبار سخانات يونيون اير الكهربائية والغاز من حيث الثرموستات، وعناصر التسخين، وصمامات الأمان، وتنظيف الترسبات الكلسية للحفاظ على سرعة التسخين وسلامة التوصيلات وثبات ضغط المياه الساخنة.</p>
           <div class="faultbox">
             <strong>أعطال سخانات يونيون اير الشائعة</strong>
@@ -533,7 +594,49 @@ footer{background:var(--slate);color:#dce5ec;padding:42px 0 42px;text-align:righ
     </div>
   </section>
 
-  <section id="location" class="section white">
+  <section id="booking" class="section white">
+    <div class="wrap">
+      <div class="booking">
+        <div class="heading">
+          <h2>حجز موعد فحص</h2>
+          <p>أدخل بيانات الجهاز والمنطقة لإرسال البلاغ مباشرة عبر واتساب</p>
+        </div>
+        <form class="formgrid" id="bookingForm">
+          <div class="field">
+            <label for="name">الاسم</label>
+            <input id="name" name="name" type="text" required placeholder="اكتب الاسم">
+          </div>
+          <div class="field">
+            <label for="phone">رقم الهاتف</label>
+            <input id="phone" name="phone" type="tel" required placeholder="01xxxxxxxxx">
+          </div>
+          <div class="field">
+            <label for="device">نوع الجهاز</label>
+            <select id="device" name="device">
+              <option value="غسالات يونيون اير">غسالات يونيون اير</option>
+              <option value="ثلاجات يونيون اير">ثلاجات يونيون اير</option>
+              <option value="ديب فريزر يونيون اير">ديب فريزر يونيون اير</option>
+              <option value="تكييفات يونيون اير">تكييفات يونيون اير</option>
+              <option value="بوتاجازات يونيون اير">بوتاجازات يونيون اير</option>
+              <option value="سخانات يونيون اير">سخانات يونيون اير</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="area">المنطقة</label>
+            <input id="area" name="area" type="text" required placeholder="مثال: مدينة نصر، المعادي، الهرم، أكتوبر، زايد">
+          </div>
+          <div class="field full">
+            <label for="issue">وصف العطل أو الموديل</label>
+            <textarea id="issue" name="issue" rows="3" placeholder="اكتب العطل الظاهر أو رمز الخطأ"></textarea>
+          </div>
+          <button class="submit" type="submit">إرسال الطلب عبر واتساب (01156174546)</button>
+          <p class="hint">يتم فتح واتساب برسالة جاهزة تحتوي على بيانات البلاغ.</p>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <section id="location" class="section">
     <div class="wrap">
       <div class="heading">
         <h2>الموقع والخريطة</h2>
@@ -549,13 +652,13 @@ footer{background:var(--slate);color:#dce5ec;padding:42px 0 42px;text-align:righ
           <a class="direction-link" href="https://maps.app.goo.gl/T3wgNZ4vTtNtSV8h7" target="_blank" rel="noopener">فتح الموقع والاتجاهات في Google Maps</a>
         </div>
         <div class="mapframe">
-          <iframe title="خريطة صيانة يونيون اير" src="https://www.google.com/maps?q=30.0492506,31.1999128&hl=ar&z=16&output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+          <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3453.5679513345012!2d31.199912799999996!3d30.0492506!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x14584136aa042677%3A0x51df6184b321a426!2sUnion%20Air!5e0!3m2!1sen!2seg!4v1798469718548!5m2!1sen!2seg" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" title="خريطة صيانة يونيون اير"></iframe>
         </div>
       </div>
     </div>
   </section>
 
-  <section id="areas" class="section">
+  <section id="areas" class="section white">
     <div class="wrap">
       <div class="heading">
         <h2>مناطق الخدمة</h2>
@@ -593,14 +696,14 @@ footer{background:var(--slate);color:#dce5ec;padding:42px 0 42px;text-align:righ
   <section id="reviews" class="reviews-section">
     <div class="reviews-inner">
       <div class="heading">
-        <h2>تقييمات الأعضاء</h2>
-        <p>إجمالي التقييمات المسجلة على الخريطة: 47 تقييم</p>
+        <h2>آراء عملائنا</h2>
+        <p>مجموعة من تجارب العملاء الإيجابية والإشادة بسرعة الاستجابة ودقة الفحص والمتابعة بعد الصيانة.</p>
       </div>
       <div class="reviews-summary">
         <div class="reviews-score">
           <strong>5.0 / 5</strong>
           <span class="reviews-stars" aria-label="5 من 5">★★★★★</span>
-          <span>47 تقييم على خرائط جوجل</span>
+          <span>إشادة بتجارب الفحص والمتابعة</span>
         </div>
         <a href="https://maps.app.goo.gl/T3wgNZ4vTtNtSV8h7" target="_blank" rel="noopener" style="color:#084c29;font-weight:800;text-decoration:underline">عرض صفحة الخريطة</a>
       </div>
@@ -655,48 +758,82 @@ footer{background:var(--slate);color:#dce5ec;padding:42px 0 42px;text-align:righ
           <div class="review-card-stars" aria-label="5 من 5 نجوم">★★★★★</div>
           <p class="review-text">نتيجة مرضية جداً في تشغيل الغسالة بهدوء وثبات أثناء العصر.</p>
         </article>
+        <article class="review-card">
+          <div class="review-person"><span class="review-avatar">أ</span><strong>أحمد السعيد</strong></div>
+          <div class="review-card-stars" aria-label="5 من 5 نجوم">★★★★★</div>
+          <p class="review-text">فحص دقيق لمشكلة السحب في الغسالة وإرجاعها للعمل بسلاسة.</p>
+        </article>
+        <article class="review-card">
+          <div class="review-person"><span class="review-avatar">د</span><strong>داليا فؤاد</strong></div>
+          <div class="review-card-stars" aria-label="5 من 5 نجوم">★★★★★</div>
+          <p class="review-text">اهتمام واضح بتنظيف الفلاتر وضبط حرارة التكييف في أكتوبر.</p>
+        </article>
+        <article class="review-card">
+          <div class="review-person"><span class="review-avatar">ش</span><strong>شريف رفاعي</strong></div>
+          <div class="review-card-stars" aria-label="5 من 5 نجوم">★★★★★</div>
+          <p class="review-text">توضيح كامل للقطع المطلوبة قبل بدء الإصلاح بدون أي مفاجآت.</p>
+        </article>
+        <article class="review-card">
+          <div class="review-person"><span class="review-avatar">إ</span><strong>إيمان جلال</strong></div>
+          <div class="review-card-stars" aria-label="5 من 5 نجوم">★★★★★</div>
+          <p class="review-text">معالجة ممتازة لتراكم الثلج في الثلاجة واستقرار التبريد.</p>
+        </article>
+        <article class="review-card">
+          <div class="review-person"><span class="review-avatar">ح</span><strong>حسام نصر</strong></div>
+          <div class="review-card-stars" aria-label="5 من 5 نجوم">★★★★★</div>
+          <p class="review-text">التزام بالوقت وأداء منضبط في فحص البوتاجاز والسخان.</p>
+        </article>
       </div>
     </div>
   </section>
 
-  <section id="booking" class="section white">
+  <section id="faq" class="section white">
     <div class="wrap">
-      <div class="booking">
-        <div class="heading">
-          <h2>حجز موعد فحص</h2>
-          <p>أدخل بيانات الجهاز والمنطقة لإرسال البلاغ مباشرة عبر واتساب</p>
-        </div>
-        <form class="formgrid" id="bookingForm">
-          <div class="field">
-            <label for="name">الاسم</label>
-            <input id="name" name="name" type="text" required placeholder="اكتب الاسم">
-          </div>
-          <div class="field">
-            <label for="phone">رقم الهاتف</label>
-            <input id="phone" name="phone" type="tel" required placeholder="01xxxxxxxxx">
-          </div>
-          <div class="field">
-            <label for="device">نوع الجهاز</label>
-            <select id="device" name="device">
-              <option value="غسالات يونيون اير">غسالات يونيون اير</option>
-              <option value="ثلاجات يونيون اير">ثلاجات يونيون اير</option>
-              <option value="ديب فريزر يونيون اير">ديب فريزر يونيون اير</option>
-              <option value="تكييفات يونيون اير">تكييفات يونيون اير</option>
-              <option value="بوتاجازات يونيون اير">بوتاجازات يونيون اير</option>
-              <option value="سخانات يونيون اير">سخانات يونيون اير</option>
-            </select>
-          </div>
-          <div class="field">
-            <label for="area">المنطقة</label>
-            <input id="area" name="area" type="text" required placeholder="مثال: مدينة نصر، المعادي، الهرم، أكتوبر، زايد">
-          </div>
-          <div class="field full">
-            <label for="issue">وصف العطل أو الموديل</label>
-            <textarea id="issue" name="issue" rows="3" placeholder="اكتب العطل الظاهر أو رمز الخطأ"></textarea>
-          </div>
-          <button class="submit" type="submit">إرسال الطلب عبر واتساب (01156174546)</button>
-          <p class="hint">يتم فتح واتساب برسالة جاهزة تحتوي على بيانات البلاغ.</p>
-        </form>
+      <div class="heading">
+        <h2>الأسئلة الشائعة</h2>
+        <p>إجابات مباشرة لأكثر الأسئلة تكراراً حول صيانة أجهزة يونيون اير</p>
+      </div>
+      <div class="faqs">
+        <details>
+          <summary>ما هي مناطق الخدمة لصيانة يونيون اير؟</summary>
+          <p>نستقبل طلبات صيانة أجهزة يونيون اير في القاهرة والجيزة ومدينة 6 أكتوبر والشيخ زايد، ويتم تأكيد الموعد حسب المنطقة عند تسجيل البلاغ.</p>
+        </details>
+        <details>
+          <summary>كيف أطلب فحص أجهزة يونيون اير؟</summary>
+          <p>يمكن الاتصال على 01015789477 أو إرسال بيانات الجهاز والعطل والمنطقة عبر واتساب على 01156174546.</p>
+        </details>
+        <details>
+          <summary>هل يتم إبلاغ العميل بالتكلفة قبل بدء الإصلاح؟</summary>
+          <p>نعم، يتم تحديد العطل وقطع الغيار المطلوبة إن وجدت وتوضيح التكلفة قبل بدء الإصلاح.</p>
+        </details>
+        <details>
+          <summary>لماذا تتوقف غسالة يونيون اير عن سحب أو طرد المياه؟</summary>
+          <p>قد يرجع ذلك إلى انخفاض ضغط الشبكة، أو انسداد فلتر الطلمبة، أو انثناء خرطوم الصرف، أو خلل في حساس منسوب المياه أو صمام الدخول.</p>
+        </details>
+        <details>
+          <summary>ما سبب ضعف التبريد في الجزء السفلي لثلاجة يونيون اير؟</summary>
+          <p>غالباً يرتبط بانسداد ممرات الهواء أو تراكم الثلج على المبخر أو مشكلة في مروحة التوزيع أو حساس الإذابة، وليس بالضرورة نقص وسيط التبريد.</p>
+        </details>
+        <details>
+          <summary>كيف يتم التعامل مع بارومة وصدأ قاعدة الغسالة؟</summary>
+          <p>يتم فحص مصدر الرطوبة أو التسريب أولاً ثم تقييم إمكانية المعالجة والسمكرة والدهان المناسب حسب حالة الصاج.</p>
+        </details>
+        <details>
+          <summary>هل تستقبلون البلاغات على مدار 24 ساعة؟</summary>
+          <p>نعم، يتم استقبال البلاغات يومياً على مدار 24 ساعة وتنسيق الموعد حسب المنطقة وتوافر الفني.</p>
+        </details>
+        <details>
+          <summary>ما البيانات المطلوبة قبل حجز الفحص؟</summary>
+          <p>الاسم ورقم الهاتف ونوع الجهاز ورقم الموديل إن أمكن، ووصف العطل والمنطقة والموعد المناسب.</p>
+        </details>
+        <details>
+          <summary>لماذا ينقط تكييف يونيون اير مياهاً من الوحدة الداخلية؟</summary>
+          <p>قد يحدث بسبب انسداد خرطوم الصرف أو اتساخ الفلاتر والمبخر أو عدم استواء تركيب الوحدة الداخلية.</p>
+        </details>
+        <details>
+          <summary>ما أسباب ضعف اشتعال بوتاجاز يونيون اير أو تأخر تسخين السخان؟</summary>
+          <p>في البوتاجاز يرتبط بتراكم الدهون على الفونيات أو شمعات الإشعال، وفي السخان بالترسبات الكلسية أو الثرموستات أو عنصر التسخين.</p>
+        </details>
       </div>
     </div>
   </section>
@@ -712,12 +849,12 @@ footer{background:var(--slate);color:#dce5ec;padding:42px 0 42px;text-align:righ
       <div class="footer-col">
         <h3>الخدمات الفنية</h3>
         <ul>
-          <li><a href="#services">غسالات يونيون اير</a></li>
-          <li><a href="#services">ثلاجات يونيون اير</a></li>
-          <li><a href="#services">ديب فريزر يونيون اير</a></li>
-          <li><a href="#services">تكييفات يونيون اير</a></li>
-          <li><a href="#services">بوتاجازات يونيون اير</a></li>
-          <li><a href="#services">سخانات يونيون اير</a></li>
+          <li><a href="#services">صيانة غسالات يونيون اير</a></li>
+          <li><a href="#services">صيانة ثلاجات يونيون اير</a></li>
+          <li><a href="#services">صيانة ديب فريزر يونيون اير</a></li>
+          <li><a href="#services">صيانة تكييفات يونيون اير</a></li>
+          <li><a href="#services">صيانة بوتاجازات يونيون اير</a></li>
+          <li><a href="#services">صيانة سخانات يونيون اير</a></li>
         </ul>
       </div>
       <div class="footer-col">
@@ -725,10 +862,10 @@ footer{background:var(--slate);color:#dce5ec;padding:42px 0 42px;text-align:righ
         <ul>
           <li><a href="#codes">جدول أعطال أجهزة يونيون اير</a></li>
           <li><a href="#guide">أعطال يونيون اير وطرق التعامل</a></li>
+          <li><a href="#booking">حجز موعد فحص</a></li>
           <li><a href="#location">الموقع والخريطة</a></li>
           <li><a href="#areas">مناطق الخدمة</a></li>
-          <li><a href="#booking">حجز موعد فحص</a></li>
-          <li><a href="https://maps.app.goo.gl/T3wgNZ4vTtNtSV8h7" target="_blank" rel="noopener">صفحة الخريطة</a></li>
+          <li><a href="#faq">الأسئلة الشائعة</a></li>
         </ul>
       </div>
     </div>
